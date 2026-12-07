@@ -1,0 +1,17 @@
+.git/
+.gitignore
+.env
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+instance/
+*.db
+*.sqlite
+*.sqlite3
+*.tar.gz
+rapport.pdf
+docs/
+.vscode/
+.idea/

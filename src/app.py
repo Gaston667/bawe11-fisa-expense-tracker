@@ -24,6 +24,7 @@ def create_app():
         "SECRET_KEY", "dev-secret-key-expense-tracker"
     )
     app.config["DATABASE"] = os.environ.get("EXPENSE_TRACKER_DATABASE", os.path.join(instance_path, "expense_tracker.db"))
+    os.makedirs(os.path.dirname(app.config["DATABASE"]), exist_ok=True)
     app.config["PERMANENT_SESSION_LIFETIME"] = timedelta(minutes=15)
     app.config["SESSION_REFRESH_EACH_REQUEST"] = True
 
